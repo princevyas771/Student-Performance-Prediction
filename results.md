@@ -41,15 +41,23 @@ The Mathematics dataset was divided into 80% training data and 20% testing data 
 
 Mean Absolute Error (MAE) and R² Score were used to evaluate model performance.
 
-A lower MAE indicates smaller average prediction errors.
+A lower MAE indicates smaller average prediction errors, while a higher R² score generally indicates better explanatory performance.
 
 | Model | Test MAE | R² Score |
 |---|---:|---:|
-| Baseline (Mean) | [Insert actual result] | [Insert actual result] |
-| Decision Tree | [Insert actual result] | [Insert actual result] |
-| Random Forest | [Insert actual result] | [Insert actual result] |
+| Baseline (Mean) | 3.646 | -0.010 |
+| Decision Tree | 1.462 | 0.657 |
+| Random Forest | 1.191 | 0.801 |
 
-**Initial Evaluation:** The final comparison will identify which model performed best and whether it improved upon the baseline.
+### Initial Evaluation Analysis
+
+The Random Forest model achieved the best performance among the three models, with the lowest MAE of 1.191 and the highest R² score of 0.801.
+
+The Decision Tree also performed better than the baseline model.
+
+The baseline model produced a negative R² score (-0.010), indicating that it performed slightly worse than predicting the average target value for every test sample.
+
+These results show that the Random Forest model was the strongest model in the initial Mathematics dataset evaluation.
 
 ## 5. Feature Importance Analysis
 
@@ -142,6 +150,8 @@ The results demonstrate that additional training data does not necessarily impro
 
 The project demonstrated a complete introductory Machine Learning workflow involving dataset preparation, regression model training, evaluation, feature importance analysis, prediction error inspection, cross-subject testing and model improvement.
 
+The Random Forest model achieved the best initial Mathematics test performance, with an MAE of 1.191 and an R² score of 0.801.
+
 The Random Forest model achieved a Portuguese cross-subject MAE of 1.024 compared with a baseline MAE of 2.736.
 
 The combined training experiment improved Portuguese test MAE from 0.902 to 0.726, while Mathematics test MAE changed from 1.191 to 1.256.
@@ -160,4 +170,4 @@ These findings highlight the importance of evaluating models across different da
 
 **Author:** Prince Vyas
 
-**Project Status:** Model implementation, feature analysis, cross-subject testing and improvement experiments completed. Initial model comparison values and final documentation are to be verified.
+**Project Status:** Model implementation, initial evaluation, feature analysis, prediction error analysis, cross-subject testing and improvement experiments completed.
