@@ -1,30 +1,29 @@
 
 # Project Structure
 
+Student Performance Prediction using Machine Learning
+
 ```text
 Student-Performance-Prediction/
 │
 ├── README.md
-├── requirements.txt
 ├── results.md
 ├── PROJECT_STRUCTURE.md
+├── requirements.txt
 │
 └── Student_Performance_Prediction.ipynb
 ```
 
 ## File Description
 
-- README.md: Project overview and documentation.
-- requirements.txt: Required Python libraries.
-- results.md: Model evaluation results.
-- PROJECT_STRUCTURE.md: Repository structure.
-- Student_Performance_Prediction.ipynb: Complete ML implementation.
-
-## Execution Environment
-
-Google Colab / Python 3
+| File | Description |
+|---|---|
+| README.md | Project introduction, workflow and performance summary |
+| results.md | Detailed experimental results and analysis |
+| PROJECT_STRUCTURE.md | Repository structure and file descriptions |
+| requirements.txt | Required Python libraries |
+| Student_Performance_Prediction.ipynb | Complete ML implementation and experiments |
 
 ## Project Status
 
-Initial model implementation completed.
-Further testing and improvement are in progress.
+All major implementation and experimental analysis stages have been completed.
