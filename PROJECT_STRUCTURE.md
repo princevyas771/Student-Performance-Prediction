@@ -1,8 +1,10 @@
 # Project Structure
 
-Student Performance Prediction using Machine Learning
+## Student Performance Prediction using Machine Learning
 
-## Repository Structure
+This document describes the organisation of the project repository and the purpose of each file.
+
+## 1. Repository Structure
 
 ```text
 Student-Performance-Prediction/
@@ -15,53 +17,65 @@ Student-Performance-Prediction/
 └── Student_Performance_Prediction.ipynb
 ```
 
-## File Description
+## 2. File Description
 
 | File | Description |
 |---|---|
-| README.md | Project introduction, objectives, technologies, workflow and performance summary |
-| results.md | Detailed experimental results, model evaluation and analysis |
-| PROJECT_STRUCTURE.md | Repository structure and file descriptions |
-| requirements.txt | Required Python libraries and dependencies |
-| Student_Performance_Prediction.ipynb | Complete Machine Learning implementation, training, evaluation and experiments |
+| `README.md` | Project overview, dataset information, technologies, workflow, model performance and instructions |
+| `results.md` | Detailed experimental results, evaluation metrics, feature importance, error analysis and improvement experiments |
+| `PROJECT_STRUCTURE.md` | Repository organisation and file descriptions |
+| `requirements.txt` | Python libraries and dependencies required for the project |
+| `Student_Performance_Prediction.ipynb` | Complete Machine Learning implementation, preprocessing, training, evaluation and experiments |
 
-## Technologies Used
+## 3. Technologies and Libraries
 
 - Python
-- Google Colab
 - Pandas
 - NumPy
 - Matplotlib
 - Seaborn
 - Scikit-learn
+- Google Colab
 
-## Project Workflow
+## 4. Project Workflow
 
-1. Dataset collection and loading
-2. Exploratory Data Analysis
-3. Data preprocessing
-4. Machine Learning model training
-5. Model evaluation and comparison
-6. Feature importance analysis
-7. Prediction error analysis
-8. Cross-subject testing
-9. Model improvement experiment
-10. Experimental documentation
+1. Collect and load the UCI Student Performance datasets.
+2. Explore the datasets and understand the available features.
+3. Perform data preprocessing and feature encoding.
+4. Train the baseline, Decision Tree and Random Forest models.
+5. Evaluate model performance using MAE and R² Score.
+6. Analyse feature importance using permutation importance.
+7. Inspect predictions with the largest absolute errors.
+8. Perform cross-subject testing using the Portuguese dataset.
+9. Conduct a combined training experiment.
+10. Document experimental findings and limitations.
 
-## Project Status
+## 5. Execution Instructions
 
-**Completed**
+1. Open `Student_Performance_Prediction.ipynb`.
+2. Download the notebook or open it using Google Colab.
+3. Provide the required dataset files.
+4. Install the dependencies listed in `requirements.txt` if necessary.
+5. Execute the notebook cells in sequence.
+6. Review the generated metrics and experimental results.
 
-- Dataset preparation and preprocessing
-- Machine Learning model implementation
+## 6. Project Status
+
+**Status: Implementation and experimental analysis completed.**
+
+Completed activities:
+
+- Dataset loading and preprocessing
+- Exploratory data analysis
+- Regression model implementation
 - Model evaluation and comparison
 - Feature importance analysis
 - Prediction error analysis
 - Cross-subject testing
-- Model improvement experiments
+- Combined training experiment
 - Experimental documentation
 
-## Author
+## 7. Author
 
 **Prince Vyas**
 
